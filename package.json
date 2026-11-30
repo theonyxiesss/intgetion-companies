@@ -1,6 +1,6 @@
 {
   "name": "@intgetion/companies",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Companies for INTGETION JOB LIST: company profiles, members, logos, verification by corporate email or DNS, trust, engagement briefs.",
   "license": "UNLICENSED",
   "type": "module",
@@ -8,6 +8,10 @@
     ".": "./src/modules/companies/service/index.ts",
     "./ports": "./src/ports.ts",
     "./schemas": "./src/modules/companies/schemas/index.ts",
+    "./db": "./src/db/owned.ts",
+    "./company-mark": "./src/modules/companies/lib/company-mark.ts",
+    "./engagement-brief": "./src/modules/companies/engagement-brief.ts",
+    "./free-email-domains": "./src/modules/companies/lib/free-email-domains.ts",
     "./server": "./src/server/app.ts"
   },
   "scripts": {
@@ -18,7 +22,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@intgetion/kit": "github:theonyxiesss/intgetion-kit#v0.4.0",
+    "@intgetion/kit": "github:theonyxiesss/intgetion-kit#v0.4.2",
     "drizzle-orm": "^0.45.3",
     "pino": "10.4.0",
     "postgres": "^3.4.9",
