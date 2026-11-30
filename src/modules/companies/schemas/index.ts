@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { isValidTimeZone as isIanaTimeZone } from "@intgetion/kit";
+import { isValidTimeZone as isIanaTimeZone } from "@intgetion/kit/tz";
 import { publicHttpUrl } from "../lib/company-mark";
 
 const optionalUrl = z
